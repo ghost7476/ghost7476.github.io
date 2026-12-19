@@ -166,6 +166,33 @@
       max-width: 680px;
     }
 
+    .hero-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    a.hero-badge:hover {
+      background: rgba(255, 255, 255, 0.26);
+    }
+
     .filter-bar {
       display: flex;
       align-items: center;
@@ -333,7 +360,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      width: 100%;
+      flex: 1;
       text-decoration: none;
       background: var(--card-accent, #0F766E);
       color: #FFFFFF;
@@ -355,11 +382,38 @@
       pointer-events: none;
     }
 
+    .repo-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      flex-shrink: 0;
+      text-decoration: none;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 10px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .repo-btn:hover {
+      border-color: var(--card-accent, #0F766E);
+      color: var(--card-accent, #0F766E);
+    }
+
     .site-footer {
       margin-top: 38px;
       text-align: center;
       font-size: 12.5px;
       color: var(--text-sub);
+    }
+
+    .footer-note {
+      margin-bottom: 6px;
+      font-weight: 700;
     }
 
     .site-footer a {
@@ -397,9 +451,13 @@
 
   <main class="container">
     <section class="hero">
-      <span class="hero-eyebrow">🧠 MINDMAP LEARNING HUB · GHOST7476</span>
+      <span class="hero-eyebrow">🧠 MINDMAP LEARNING HUB · OPEN SOURCE · GHOST7476</span>
       <h1>把複雜知識變成一張張看得懂的心智圖</h1>
-      <p>純靜態、免安裝、支援手機離線 PWA 的個人跨領域知識庫——從日文文法、寵物照護到更多未來領域，持續擴充中。</p>
+      <p>純靜態、免安裝、支援手機離線 PWA 的開源跨領域知識庫——涵蓋日文文法、寵物照護、中醫養生、健身營養等主題並持續擴充。本系列皆為開源專案，歡迎各位免費瀏覽、下載或自行取用！</p>
+      <div class="hero-meta">
+        <span class="hero-badge">🔓 開源免費・歡迎自行取用與分享</span>
+        <a class="hero-badge" href="https://github.com/ghost7476" target="_blank" rel="noopener">📦 前往 GitHub 取得原始碼 →</a>
+      </div>
     </section>
 
     <div class="filter-bar" id="filterBar">
@@ -412,7 +470,8 @@
     <section class="grid" id="projectGrid"></section>
 
     <footer class="site-footer">
-      Built with Pure HTML / CSS / SVG · Powered by <a href="https://github.com/ghost7476" target="_blank" rel="noopener">GitHub Pages (@ghost7476)</a>
+      <p class="footer-note">🔓 本站與收錄之各心智圖皆為開源專案，歡迎各位自行取用、Fork 與分享交流。</p>
+      <p>Built with Pure HTML / CSS / SVG · Open Source on <a href="https://github.com/ghost7476" target="_blank" rel="noopener">GitHub (@ghost7476)</a></p>
     </footer>
   </main>
 
@@ -430,6 +489,7 @@
         status: "✅ 已上線",
         accent: "#248A53",
         url: "https://ghost7476.github.io/jp-grammar/",
+        repo: "https://github.com/ghost7476/jp-grammar",
         desc: "涵蓋 146 張文法心智圖、88 張單字圖卡、20 篇旅遊／生活／職場情境對話與五十音發音筆順表，內建 SVG 時間軸、韋恩圖、光譜尺與離線 PWA。",
         tags: ["146 文法卡", "88 單字卡", "20 情境對話", "五十音筆順", "Anki 匯出"],
         quickLinks: [
@@ -449,11 +509,10 @@
         status: "✅ 已建庫",
         accent: "#D97724",
         url: "https://ghost7476.github.io/pet-care-cards/",
+        repo: "https://github.com/ghost7476/pet-care-cards",
         desc: "涵蓋貓、狗、兔、鼠、鳥、爬蟲、魚等常見家庭寵物的新手照護指南與行為解讀卡片，幫助飼主快速掌握照護重點。",
         tags: ["貓・狗", "兔・鼠", "鳥・爬蟲・魚", "新手照護", "行為解讀"],
-        quickLinks: [
-          { label: "📦 GitHub Repo", href: "https://github.com/ghost7476/pet-care-cards" }
-        ]
+        quickLinks: []
       },
       {
         id: "tcm-wellness-cards",
@@ -464,6 +523,7 @@
         status: "✅ 已上線",
         accent: "#1E565E",
         url: "https://ghost7476.github.io/tcm-wellness-cards/",
+        repo: "https://github.com/ghost7476/tcm-wellness-cards",
         desc: "收錄 22 張九大體質／四季五臟圖卡、28 張日常居家穴位（全配極簡 SVG 定位圖）、40 項健保核可科學中藥速查（複方＋單方）、8 篇生活對症案例，以及 30 秒體質自測與十二時辰養生表。",
         tags: ["22 體質四季卡", "28 穴位＋SVG", "40 健保中藥", "8 對症案例", "30 秒自測"],
         quickLinks: [
@@ -483,6 +543,7 @@
         status: "✅ 已建庫",
         accent: "#C2410C",
         url: "https://ghost7476.github.io/fitness-nutrition-cards/",
+        repo: "https://github.com/ghost7476/fitness-nutrition-cards",
         desc: "涵蓋 12 張六大肌群解剖訓練心智圖（附極簡 SVG 正背面肌群高亮圖）、12 張飲食巨量營養與補劑圖卡、6 篇課表情境與排雷實戰，以及 TDEE 計算機與台灣外食蛋白速查表。",
         tags: ["12 肌群＋SVG定位", "12 飲食補劑卡", "6 實戰課表", "TDEE 計算機", "外食紅綠燈"],
         quickLinks: [
@@ -566,6 +627,9 @@
           const ctaHtml = p.url
             ? `<a class="enter-btn" href="${p.url}">進入專案 →</a>`
             : `<span class="enter-btn disabled">🚧 籌備規劃中</span>`;
+          const repoHtml = p.repo
+            ? `<a class="repo-btn" href="${p.repo}" target="_blank" rel="noopener" title="前往 GitHub Repository">📦 GitHub</a>`
+            : "";
 
           return `
             <article class="project-card" style="--card-accent:${p.accent}">
@@ -583,7 +647,7 @@
                 <p class="card-desc">${p.desc}</p>
                 <div class="tag-row">${tagsHtml}</div>
                 ${quickHtml}
-                <div class="card-footer">${ctaHtml}</div>
+                <div class="card-footer">${ctaHtml}${repoHtml}</div>
               </div>
             </article>
           `;
