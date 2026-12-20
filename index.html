@@ -591,7 +591,7 @@
     <section class="hero">
       <span class="hero-eyebrow">🧠 MINDMAP LEARNING HUB · AI 協作知識庫 · GHOST7476</span>
       <h1>把複雜知識變成一張張看得懂的心智圖</h1>
-      <p>純靜態、免安裝、支援手機離線 PWA 的開源跨領域心智圖知識庫——涵蓋日文文法、寵物照護、中醫養生、健身營養等主題並持續擴充。心智圖系列皆為開源專案，歡迎免費瀏覽、下載或自行取用！</p>
+      <p>純靜態、免安裝、支援手機離線 PWA 的開源跨領域知識庫——涵蓋日文文法、寵物照護、中醫養生、健身營養、聖經歷史與白噪音、分齡找書等實用工具並持續擴充。心智圖系列皆為開源專案，歡迎免費瀏覽、下載或自行取用！</p>
       <div class="hero-meta">
         <span class="hero-badge">🤖 AI 協作整理・僅供學習參考</span>
         <span class="hero-badge">🔓 心智圖系列開源免費・歡迎取用與分享</span>
@@ -605,7 +605,7 @@
       <button class="filter-pill" data-cat="language" type="button">🌐 語言學習</button>
       <button class="filter-pill" data-cat="life" type="button">🐾 寵物與生活</button>
       <button class="filter-pill" data-cat="humanities" type="button">🏛️ 歷史與人文</button>
-      <button class="filter-pill" data-cat="tools" type="button">🎧 專注工具</button>
+      <button class="filter-pill" data-cat="tools" type="button">🛠️ 實用工具</button>
       <button class="filter-pill" data-cat="planned" type="button">✨ 未來規劃</button>
     </div>
 
@@ -675,8 +675,8 @@
         accent: "#248A53",
         url: "https://ghost7476.github.io/jp-grammar/",
         repo: "https://github.com/ghost7476/jp-grammar",
-        desc: "涵蓋 146 張文法心智圖、88 張單字圖卡、20 篇旅遊／生活／職場情境對話與五十音發音筆順表，內建 SVG 時間軸、韋恩圖、光譜尺與離線 PWA。",
-        tags: ["146 文法卡", "88 單字卡", "20 情境對話", "五十音筆順", "Anki 匯出"],
+        desc: "《日文會繞路》從 N5 到 N1 用中文講清楚：收錄 146 張文法心智圖、88 張單字圖卡、五十音發音筆順表、20 篇情境對話（附考點解析）與測驗館・動詞 12 變化查詢機，內建六大 SVG 圖表與離線 PWA。",
+        tags: ["146 文法卡", "88 單字卡", "20 情境對話", "測驗・動詞變化", "Anki 匯出"],
         quickLinks: [
           { label: "📘 文法圖卡", href: "https://ghost7476.github.io/jp-grammar/index.html" },
           { label: "📖 單字圖卡", href: "https://ghost7476.github.io/jp-grammar/vocab.html" },
@@ -688,16 +688,22 @@
       {
         id: "pet-care-cards",
         category: "life",
-        categoryLabel: "寵物照護 · 新手與行為指南",
+        categoryLabel: "寵物照護 · 14 大物種圖鑑",
         emoji: "🐾",
-        title: "寵物新手照護與行為解讀卡",
-        status: "✅ 已建庫",
+        title: "寵物全齡照護與臨床健康圖鑑",
+        status: "✅ 已上線",
         accent: "#D97724",
         url: "https://ghost7476.github.io/pet-care-cards/",
         repo: "https://github.com/ghost7476/pet-care-cards",
-        desc: "涵蓋貓、狗、兔、鼠、鳥、爬蟲、魚等常見家庭寵物的新手照護指南與行為解讀卡片，幫助飼主快速掌握照護重點。",
-        tags: ["貓・狗", "兔・鼠", "鳥・爬蟲・魚", "新手照護", "行為解讀"],
-        quickLinks: []
+        desc: "涵蓋貓、狗、兔、鼠、鳥、龜、守宮、魚、天竺鼠、蜜袋鼯、刺蝟、角蛙、雪貂、龍貓等 14 大常見與特寵，從日常與高齡養護、行為忍痛訊號、高發疾病與急慢性中毒判讀，到毒物紅綠燈與 SOAP 看診病史卡。",
+        tags: ["14 大常見與特寵", "行為與忍痛訊號", "疾病與急慢性中毒", "臨床醫病分頁", "SOAP 病史卡"],
+        quickLinks: [
+          { label: "🐾 全齡照護", href: "https://ghost7476.github.io/pet-care-cards/index.html" },
+          { label: "👀 行為忍痛", href: "https://ghost7476.github.io/pet-care-cards/behavior.html" },
+          { label: "🩺 疾病毒物", href: "https://ghost7476.github.io/pet-care-cards/health.html" },
+          { label: "🚨 突發情境", href: "https://ghost7476.github.io/pet-care-cards/scenarios.html" },
+          { label: "📋 毒物與 SOAP", href: "https://ghost7476.github.io/pet-care-cards/reference.html" }
+        ]
       },
       {
         id: "tcm-wellness-cards",
@@ -709,7 +715,7 @@
         accent: "#1E565E",
         url: "https://ghost7476.github.io/tcm-wellness-cards/",
         repo: "https://github.com/ghost7476/tcm-wellness-cards",
-        desc: "收錄 22 張九大體質／四季五臟圖卡、28 張日常居家穴位（全配極簡 SVG 定位圖）、40 項健保核可科學中藥速查（複方＋單方）、8 篇生活對症案例，以及 30 秒體質自測與十二時辰養生表。",
+        desc: "收錄 22 張九大／兼夾體質與四季五臟圖卡、28 張居家穴位（全配極簡 SVG 定位圖）、40 項健保核可科學中藥速查（24 複方＋16 單方）、8 篇生活對症案例，以及 30 秒體質自測與十二時辰養生表。",
         tags: ["22 體質四季卡", "28 穴位＋SVG", "40 健保中藥", "8 對症案例", "30 秒自測"],
         quickLinks: [
           { label: "🌿 體質調理", href: "https://ghost7476.github.io/tcm-wellness-cards/index.html" },
@@ -725,12 +731,12 @@
         categoryLabel: "健身營養 · 肌群與飲食圖卡",
         emoji: "🏋️",
         title: "健身肌群訓練與飲食營養圖卡",
-        status: "✅ 已建庫",
+        status: "✅ 已上線",
         accent: "#C2410C",
         url: "https://ghost7476.github.io/fitness-nutrition-cards/",
         repo: "https://github.com/ghost7476/fitness-nutrition-cards",
-        desc: "涵蓋 12 張六大肌群解剖訓練心智圖（附極簡 SVG 正背面肌群高亮圖）、12 張飲食巨量營養與補劑圖卡、6 篇課表情境與排雷實戰，以及 TDEE 計算機與台灣外食蛋白速查表。",
-        tags: ["12 肌群＋SVG定位", "12 飲食補劑卡", "6 實戰課表", "TDEE 計算機", "外食紅綠燈"],
+        desc: "涵蓋 12 張六大肌群訓練心智圖（附極簡 SVG 正背面目標肌群高亮圖）、12 張飲食營養與實證補劑圖卡、6 篇實戰課表與動作排雷案例，以及 TDEE 營養素計算機、台灣外食速查與 RPE/1RM 參考表。",
+        tags: ["12 肌群＋SVG定位", "12 飲食補劑卡", "6 實戰課表", "TDEE 計算機", "外食與 RPE 速查"],
         quickLinks: [
           { label: "🏋️ 肌群訓練", href: "https://ghost7476.github.io/fitness-nutrition-cards/index.html" },
           { label: "🥗 飲食營養", href: "https://ghost7476.github.io/fitness-nutrition-cards/nutrition.html" },
@@ -748,7 +754,7 @@
         accent: "#7C4A2D",
         url: "https://ghost7476.github.io/bible-history-cards/",
         repo: "https://github.com/ghost7476/bible-history-cards",
-        desc: "收錄 8 大時代 36 張聖經與教會歷史心智圖（100% 附神學解析與跨宗教考古外掛）、16 張核心神學與古代宗教圖卡、8 大歷史交會現場，以及三軌歷史年表（對照中國朝代）、66 卷書一鍵外連查經與跨宗教比較矩陣。",
+        desc: "收錄 8 大時代 36 張聖經與教會歷史心智圖（三層漸進經文＋100% 神學與跨宗教考古外掛）、16 張神學與古代宗教圖卡、8 大歷史交會現場，以及三軌歷史年表、列王先知表與 66 卷書一鍵查經。",
         tags: ["36 時代主軸卡", "16 神學與他宗教", "8 大歷史現場", "66 卷書外連", "三軌歷史年表"],
         quickLinks: [
           { label: "🗺️ 時代主軸", href: "https://ghost7476.github.io/bible-history-cards/index.html" },
@@ -769,6 +775,20 @@
         repo: "https://github.com/ghost7476/ambient-mixer",
         desc: "專為助眠與深度專注設計的網頁版環境音混音台。支援雨聲、篝火、咖啡廳、風扇 4 軌獨立滑桿混音，以 Web Audio API 即時立體聲合成、零等待無縫循環，內建情境預設、睡眠定時淡出與 URL 配方分享。",
         tags: ["4 軌獨立混音", "Web Audio 即時合成", "情境預設", "睡眠定時淡出", "URL 配方分享"],
+        quickLinks: []
+      },
+      {
+        id: "tw-book-finder",
+        category: "tools",
+        categoryLabel: "閱讀找書 · TW Book Finder",
+        emoji: "📚",
+        title: "台灣圖書分齡探索站",
+        status: "✅ 已上線",
+        accent: "#0369A1",
+        url: "https://tw-book-finder.pages.dev",
+        repo: "https://github.com/ghost7476/tw-book-finder",
+        desc: "整合國家圖書館逾 18 萬筆台灣 ISBN 新書與文化部「中小學生讀物選介」開放資料，依適讀年齡、書店分類與分級註記（自動隱藏限制級）快速找書，並一鍵查詢博客來與全國圖書館館藏。",
+        tags: ["18 萬筆台灣書訊", "適讀分齡篩選", "文化部選介好書", "自動隱藏限制級", "圖書館一鍵查館藏"],
         quickLinks: []
       },
       {
